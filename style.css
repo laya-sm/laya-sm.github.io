@@ -247,7 +247,7 @@ h2::after { content: ""; display: block; width: 64px; height: 1px; background: v
 
 /* Keep dates beside the titles */
 @media (min-width: 901px) {
-  .entry { grid-template-columns: 84px 1fr; gap: 20px; }
+  .entry { grid-template-columns: 72px 1fr; gap: 28px; }
   .entry .row { flex-wrap: nowrap; }
 }
 
@@ -256,12 +256,10 @@ h2::after { content: ""; display: block; width: 64px; height: 1px; background: v
 
 /* Affiliation logos (transparent PNGs) */
 .logos img { display: block; width: 225px; height: auto; }
-.entry > img { max-width: 84px; justify-self: start; }
-.en-unimi-seal { --h: 92px; }
-.en-azad { --h: 92px; }
-.en-auxologico { --h: 25px; }
+/* Every entry logo sits in the same 72 x 54 box, so the text always starts at the same place */
+.entry > img { width: 72px; max-width: 72px; height: 54px; margin-top: 3px; object-fit: contain; object-position: center top; }
 :root[data-theme="dark"] .logos img, :root[data-theme="dark"] .entry > img { mix-blend-mode: normal; filter: brightness(0) invert(1); opacity: .75; }
 :root[data-theme="dark"] .logos a:hover img, :root[data-theme="dark"] .entry:hover > img { filter: brightness(0) invert(1); opacity: 1; }
 
 @media (max-width: 900px) { .news-list { max-height: 480px; } }
-@media (min-width: 901px) { .entry > img { justify-self: center; } }
+@media (max-width: 900px) { .entry > img { object-position: left top; margin-bottom: 4px; } }
