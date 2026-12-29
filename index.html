@@ -213,12 +213,7 @@
       <!-- CV -->
       <section id="cv" class="page" hidden>
         <h2>Curriculum Vitae</h2>
-        <!-- Shows cv.pdf (repo root) automatically once it is uploaded. -->
-        <p id="cv-missing" class="note">My CV will be available here soon.</p>
-        <div id="cv-ok" hidden>
-          <a class="btn" href="cv.pdf" target="_blank"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <polyline points="7 10 12 15 17 10" /> <line x1="12" x2="12" y1="15" y2="3" /> </svg>Download CV</a>
-          <iframe class="cv-frame" src="about:blank" title="CV"></iframe>
-        </div>
+        <p class="note">My CV is available upon request. Please <a href="mailto:laya.sajedimonfared@studenti.unimi.it">contact me by email</a>.</p>
       </section>
     </main>
 
@@ -281,12 +276,6 @@
       try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
     });
     document.getElementById('y').textContent = new Date().getFullYear();
-    fetch('cv.pdf', { method: 'HEAD' }).then(r => {
-      if (!r.ok) return;
-      document.getElementById('cv-missing').hidden = true;
-      document.getElementById('cv-ok').hidden = false;
-      document.querySelector('.cv-frame').src = 'cv.pdf';
-    }).catch(() => {});
   </script>
 </body>
 </html>
