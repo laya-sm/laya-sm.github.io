@@ -210,9 +210,7 @@ body, .side, .tools a, .tools button { transition: background-color .35s, color 
   .social { padding-top: 8px; }
 }
 
-/* Text marks used in place of institution logos */
-.wordmark { font-size: 19px; font-weight: 500; color: var(--muted); transition: color .25s; }
-.wordmark:hover { color: var(--gold); }
+/* Short institution names beside entries */
 .entry .mark { font-size: 15px; font-weight: 600; color: var(--gold); margin-top: 2px; }
 .points { margin: 8px 0 0; padding-left: 18px; font-size: 15.5px; }
 .points li { margin-bottom: 4px; }
@@ -256,3 +254,12 @@ h2::after { content: ""; display: block; width: 64px; height: 1px; background: v
 
 /* Link to the thesis page */
 .thesis-link { margin-top: 14px; padding: 9px 18px; }
+
+/* Affiliation logos (transparent PNGs) */
+.lg-unimi { --h: 84px; }
+.lg-auxologico { --h: 48px; }
+.logos img { display: block; }
+:root[data-theme="dark"] .logos img { mix-blend-mode: normal; filter: brightness(0) invert(1); opacity: .75; }
+:root[data-theme="dark"] .logos a:hover img { filter: brightness(0) invert(1); opacity: 1; }
+
+@media (max-width: 900px) { .news-list { max-height: 480px; } }
