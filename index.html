@@ -18,7 +18,7 @@
   <aside class="side">
     <div class="portrait"><img src="images/laya-sajedimonfared.jpg" alt="Portrait of Laya Sajedimonfared"></div>
     <h1>Laya Sajedimonfared</h1>
-    <div class="caps">Research Intern</div>
+    <div class="caps">Molecular Biotechnology</div>
     <div class="orn">◆ ◆ ◆</div>
     <nav class="menu" aria-label="Sections">
         <a href="#about"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /> <circle cx="12" cy="7" r="4" /> </svg>About</a>
@@ -48,14 +48,14 @@
       <section id="about" class="page">
         <h2>About</h2>
         <p class="just">
-          I'm a research intern in the Endocrine and Metabolic Laboratory at
-          <a class="link" href="https://www.auxologico.it/">IRCCS Istituto Auxologico Italiano</a> in Milan. My background is in
-          <b>Molecular Biotechnology and Bioinformatics</b>, which I studied at master's level at the
+          I completed my MSc in <b>Molecular Biotechnology and Bioinformatics</b> at the
           <a class="link" href="https://www.unimi.it/en">University of Milan</a>, after a BSc in <b>Biotechnology</b> from Azad University in Tehran.
+          During my master's, I was a research intern in the Endocrine and Metabolic Laboratory at
+          <a class="link" href="https://www.auxologico.it/">IRCCS Istituto Auxologico Italiano</a> in Milan.
         </p>
         <p class="just">
           My research interests are <b>molecular and medical biotechnology</b>, <b>human genetics</b> and <b>bioinformatics</b>.
-          My current work combines variant analysis with laboratory experiments to understand how genetic variants
+          My thesis combined variant analysis with laboratory experiments to understand how genetic variants
           contribute to <b>congenital hypothyroidism</b>.
         </p>
 
@@ -68,9 +68,10 @@
           <span class="caps">News</span>
           <!-- Newest first. The list scrolls once it grows beyond about five items. -->
           <div class="news-list">
+          <div class="row"><span>Oct 2026</span><span>Completed my MSc in Molecular Biotechnology and Bioinformatics at the University of Milan.</span></div>
           <div class="row"><span>2026</span><span>Our paper on miR-616 in triple-negative breast cancer was published in Archives of Breast Cancer.</span></div>
           <div class="row"><span>Sep 2025</span><span>Joined IRCCS Istituto Auxologico Italiano as a research intern.</span></div>
-          <div class="row"><span>Oct 2023</span><span>Started my MSc in Molecular Biotechnology and Bioinformatics at the University of Milan.</span></div>
+          <div class="row"><span>Oct 2023</span><span>Started my MSc at the University of Milan.</span></div>
           </div>
         </div>
 
@@ -106,13 +107,13 @@
           <div>
             <div class="row"><h3>MSc in Molecular Biotechnology and Bioinformatics</h3><span class="when">Oct 2023 – Oct 2026</span></div>
             <div class="where">University of Milan (Università degli Studi di Milano), Italy</div>
-            <p>Thesis: <em>Functional characterization of novel pathological mechanisms in congenital hypothyroidism</em>.</p>
+            <p>Thesis: <em>Functional characterization of novel pathological mechanisms in patients with congenital hypothyroidism</em>.</p>
           </div>
         </div>
         <div class="entry">
           <span class="mark">Azad</span>
           <div>
-            <div class="row"><h3>BSc in Biotechnology</h3><span class="when">2018 – 2022</span></div>
+            <div class="row"><h3>BSc in Biotechnology</h3><span class="when">Sep 2018 – Jul 2022</span></div>
             <div class="where">Azad University, Tehran, Iran</div>
           </div>
         </div>
@@ -124,7 +125,7 @@
         <div class="entry">
           <span class="mark">Auxologico</span>
           <div>
-            <div class="row"><h3>Research Intern</h3><span class="when">Sep 2025 – present</span></div>
+            <div class="row"><h3>Research Intern</h3><span class="when">Sep 2025 – Oct 2026</span></div>
             <div class="where">Endocrine and Metabolic Laboratory, IRCCS Istituto Auxologico Italiano, Milan, Italy</div>
             <ul class="points">
               <li>Prioritized patient-derived genetic variants from targeted NGS and WES using in silico predictions.</li>
@@ -147,7 +148,7 @@
               <li>Developed an RNA-seq analysis pipeline in R, including data cleaning, filtering and normalization of sequencing data.</li>
               <li>Explored gene expression patterns across tissues using MDS analysis and clustering.</li>
               <li>Identified genes with significant differential expression between selected tissues.</li>
-              <li>Annotated differentially expressed genes to better understand their biological significance.</li>
+              <li>Annotated differentially expressed genes to investigate their biological significance.</li>
               <li>Investigated sex-specific gene expression differences within individual tissues.</li>
             </ul>
           </div>
@@ -186,21 +187,27 @@
       <!-- Certificates -->
       <section id="certificates" class="page" hidden>
         <h2>Certificates</h2>
-        <p class="note">Select a certificate to verify it on Coursera.</p>
+        <div class="filters" role="tablist" aria-label="Filter certificates">
+          <button type="button" class="on" data-filter="all">All</button>
+          <button type="button" data-filter="bio">Medicine</button>
+          <button type="button" data-filter="ai">AI / ML</button>
+          <button type="button" data-filter="bioinf">Bioinformatics</button>
+        </div>
         <div class="certs">
-          <figure class="cert">
-            <a class="frame" href="https://www.coursera.org/account/accomplishments/verify/QANGGP2M1SEB" target="_blank" rel="noopener" aria-label="Verify Precision Medicine certificate on Coursera"><svg class="seal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /> </svg><span class="caps">Coursera</span></a>
+          <figure class="cert" data-domain="bio" data-full="images/certificates/precision-medicine.jpg" data-pdf="Certificates/Precision-medicine.pdf">
+            <button type="button" class="frame" aria-label="View Precision Medicine certificate"><img src="images/certificates/precision-medicine-thumb.jpg" alt="Precision Medicine certificate" loading="lazy"></button>
             <figcaption><span class="ct">Precision Medicine</span></figcaption>
           </figure>
-          <figure class="cert">
-            <a class="frame" href="https://www.coursera.org/account/accomplishments/verify/RA6KKXT7G4PC" target="_blank" rel="noopener" aria-label="Verify Machine Learning for Healthcare certificate on Coursera"><svg class="seal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /> </svg><span class="caps">Coursera</span></a>
-            <figcaption><span class="ct">Machine Learning for Healthcare</span></figcaption>
+          <figure class="cert" data-domain="ai" data-full="images/certificates/machine-learning-healthcare.jpg" data-pdf="Certificates/Machine-learning-healthcare.pdf">
+            <button type="button" class="frame" aria-label="View Fundamentals of Machine Learning for Healthcare certificate"><img src="images/certificates/machine-learning-healthcare-thumb.jpg" alt="Fundamentals of Machine Learning for Healthcare certificate" loading="lazy"></button>
+            <figcaption><span class="ct">Fundamentals of Machine Learning for Healthcare</span></figcaption>
           </figure>
-          <figure class="cert">
-            <a class="frame" href="https://www.coursera.org/account/accomplishments/verify/ZWG9A5US32JK" target="_blank" rel="noopener" aria-label="Verify Python for Genomic Data Science certificate on Coursera"><svg class="seal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /> </svg><span class="caps">Coursera</span></a>
+          <figure class="cert" data-domain="bioinf" data-full="images/certificates/python-genomics.jpg" data-pdf="Certificates/Python-genomics.pdf">
+            <button type="button" class="frame" aria-label="View Python for Genomic Data Science certificate"><img src="images/certificates/python-genomics-thumb.jpg" alt="Python for Genomic Data Science certificate" loading="lazy"></button>
             <figcaption><span class="ct">Python for Genomic Data Science</span></figcaption>
           </figure>
         </div>
+        <p class="empty note" hidden>More certificates in this area coming soon.</p>
       </section>
 
       <!-- CV -->
@@ -218,6 +225,20 @@
     <footer>© <span id="y"></span> Laya Sajedimonfared. All rights reserved.</footer>
   </div>
 
+  <!-- Certificate viewer -->
+  <div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Certificate">
+    <figure>
+      <img alt="">
+      <figcaption>
+        <span class="lb-title"></span>
+        <span class="lb-actions">
+          <a class="btn lb-pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M15 3h6v6" /> <path d="M10 14 21 3" /> <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /> </svg>Open PDF</a>
+          <button type="button" class="btn lb-close"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg>Close</button>
+        </span>
+      </figcaption>
+    </figure>
+  </div>
+
   <script>
     const pages = [...document.querySelectorAll('.page')].map(s => s.id);
     function show() {
@@ -228,6 +249,29 @@
     }
     addEventListener('hashchange', show);
     addEventListener('load', () => window.scrollTo({ top: 0, behavior: 'instant' }));
+    // Certificates: domain filters and full-size viewer
+    const certs = [...document.querySelectorAll('.cert')];
+    document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.filters button').forEach(x => x.classList.toggle('on', x === b));
+      const f = b.dataset.filter;
+      let shown = 0;
+      certs.forEach(c => { const ok = f === 'all' || c.dataset.domain === f; c.hidden = !ok; shown += ok; });
+      document.querySelector('#certificates .empty').hidden = shown > 0;
+    }));
+    const lb = document.querySelector('.lightbox');
+    const closeLb = () => { lb.hidden = true; document.body.style.overflow = ''; };
+    certs.forEach(c => c.querySelector('.frame').addEventListener('click', () => {
+      lb.querySelector('img').src = c.dataset.full;
+      lb.querySelector('img').alt = c.querySelector('img').alt;
+      lb.querySelector('.lb-title').textContent = c.querySelector('.ct').textContent;
+      lb.querySelector('.lb-pdf').href = c.dataset.pdf;
+      lb.hidden = false; document.body.style.overflow = 'hidden';
+      lb.querySelector('.lb-close').focus();
+    }));
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+    lb.querySelector('.lb-close').addEventListener('click', closeLb);
+    addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) closeLb(); });
+    addEventListener('hashchange', closeLb);
 
     show();
     document.getElementById('theme').addEventListener('click', () => {
