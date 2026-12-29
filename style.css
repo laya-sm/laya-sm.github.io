@@ -253,3 +253,6 @@ h2::after { content: ""; display: block; width: 64px; height: 1px; background: v
   .entry { grid-template-columns: 84px 1fr; gap: 20px; }
   .entry .row { flex-wrap: nowrap; }
 }
+
+/* Link to the thesis page */
+.thesis-link { margin-top: 14px; padding: 9px 18px; }
