@@ -247,3 +247,9 @@ h2::after { content: ""; display: block; width: 64px; height: 1px; background: v
   .side { padding-top: 30px; padding-bottom: 28px; }
   .side h1 { font-size: 25px; }
 }
+
+/* Keep dates beside the titles */
+@media (min-width: 901px) {
+  .entry { grid-template-columns: 84px 1fr; gap: 20px; }
+  .entry .row { flex-wrap: nowrap; }
+}
